@@ -10,13 +10,13 @@ function App() {
       <div className="navbar">
         <Link to="/products">📱 Sản phẩm</Link>
         <Link to="/cart">🛒 Giỏ hàng</Link>
-        <Link to="/orders">📦 Đơn mua</Link>
+        <Link to="/order">📦 Đơn mua</Link>
       </div>
 
       <Routes>
         <Route path="/products" element={<Products />} />
         <Route path="/cart" element={<Cart />} />
-        <Route path="/orders" element={<Orders />} />
+        <Route path="/order" element={<Orders />} />
       </Routes>
     </Router>
   );

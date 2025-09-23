@@ -1,8 +1,9 @@
+
 import { useSelector, useDispatch } from "react-redux";
 import { removeOrder } from "../redux/orderSlice";
 
 const Order = () => {
-  const orders = useSelector((state) => state.orders.list);
+  const orders = useSelector((state) => state.order.list);
   const dispatch = useDispatch();
 
   return (
